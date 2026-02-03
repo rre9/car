@@ -1,0 +1,116 @@
+.subNav {
+	margin: 1rem auto;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 10px 0px;
+	border-bottom: 1px solid lightgray;
+}
+
+.subNavDiv {
+	width: 90%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.subNavDivIcon {
+	cursor: pointer;
+	color: #000;
+}
+.subNavDiv h2 {
+	font-weight: 800;
+}
+
+.subNavDiv2 {
+	/* width: 28%; */
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.subNavDiv2 div {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.total {
+	font-size: 16px;
+	font-weight: bold;
+}
+.totalValue {
+	font-size: 26px;
+	font-weight: 600;
+}
+.priceDetail {
+	align-self: end;
+	font-weight: bold;
+	font-size: 10px;
+}
+
+.options {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	width: 100%;
+}
+.label {
+	width: 100%;
+	padding: 15px;
+	display: flex;
+	flex-direction: column;
+	grid-area: 5px;
+	height: fit-content;
+	cursor: pointer;
+	border-radius: 7px;
+}
+.section {
+	display: flex;
+	justify-content: space-between;
+}
+.sectionLeft {
+	display: flex;
+	align-items: center;
+	/* background-color: red; */
+	justify-content: space-between;
+	width: 90%;
+}
+.icon {
+	font-size: 24px;
+}
+.text {
+	font-size: 18px;
+	font-weight: bold;
+}
+.sectionRight {
+	display: flex;
+}
+.price {
+	margin-left: 25px;
+	font-size: 16px;
+	font-weight: 600;
+}
+.container {
+	display: flex;
+	width: 90%;
+	margin: 25px auto;
+	/* justify-content: center; */
+	gap: 20px;
+}
+
+.booking {
+	width: 60%;
+}
+
+@media (max-width: 768px) {
+	.container {
+		flex-direction: column;
+		gap: 20px;
+	}
+	.sectionLeft {
+		flex-direction: column;
+		align-items: start;
+	}
+	.booking {
+		width: 100%;
+	}
+}

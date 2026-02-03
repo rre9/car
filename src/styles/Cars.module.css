@@ -1,0 +1,354 @@
+.carsContainer {
+	margin: 0 auto;
+}
+.dropdown-container {
+	display: flex;
+	gap: 10px;
+}
+.filtersRow {
+	display: flex;
+	flex-wrap: nowrap;
+	gap: 8px;
+	padding: 10px;
+	overflow-x: auto; /* يتيح التمرير إذا المساحة ما تكفي */
+  }
+  
+  /* نخلي كل عنصر بحجم مناسب */
+  .filtersRow > * {
+	flex: 1 1 auto; /* يسمح لكل عنصر ياخذ حجم مرن */
+	min-width: 120px;
+	max-width: 180px;
+  }
+  
+  /* الزر يكون أضيق شوي */
+  .sortButton {
+	flex: 0 0 auto;
+	padding: 10px 16px;
+	background-color: #000;
+	color: #fff;
+	border: none;
+	border-radius: 20px;
+	font-size: 14px;
+	cursor: pointer;
+	white-space: nowrap;
+	height: 38px;
+  }
+.dropdown {
+	background-color: #f5f5f5;
+	border: none;
+	padding: 10px 15px;
+	border-radius: 20px;
+	font-size: 14px;
+	color: #333;
+	cursor: pointer;
+	box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown:hover {
+	background-color: #e0e0e0;
+}
+
+.header {
+	margin-bottom: 2rem;
+	padding: 0 5%;
+}
+
+.header h1 {
+	margin-bottom: 1rem;
+}
+
+.selectedCities {
+	display: flex;
+	gap: 0.5rem;
+	margin-bottom: 1rem;
+	flex-wrap: wrap;
+}
+
+.cityTag {
+	background-color: #e0d7d7;
+	padding: 0.5rem 1rem;
+	border-radius: 20px;
+	font-size: 0.9rem;
+	text-transform: capitalize;
+}
+
+
+
+.sortButton:hover {
+	opacity: 50%;
+}
+
+/* .carsGrid {
+	display: grid;
+	margin: 0 auto;
+	width: 90%;
+	gap: 1rem;
+	grid-template-columns: 1fr 1fr 1fr;
+	position: relative;
+} */
+
+.noCars {
+	text-align: center;
+	padding: 3rem;
+	color: #666;
+}
+
+.noCars svg {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+	opacity: 0.5;
+}
+.grayline {
+	border: 1px solid #ccc; /* الخط الرمادي */
+	width: 100%; /* عرض الخط */
+	margin: 10px 0; /* الهوامش */
+}
+
+.footer {
+	background-color: #1a1a1a;
+	color: #ffffff;
+	padding: 40px 0 20px;
+}
+
+.container {
+	max-width: 80%;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+.topSection {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 40px;
+}
+
+.logo {
+	height: 40px;
+	width: auto;
+}
+
+.socialIcons {
+	display: flex;
+	gap: 20px;
+}
+
+.socialLink {
+	color: #fff;
+	transition: 0.5s;
+}
+.socialLink:hover {
+	transform: scale(1.2);
+}
+
+.linksSection {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 40px;
+	margin-bottom: 40px;
+}
+
+.column {
+	display: flex;
+	flex-direction: column;
+}
+
+.columnTitle {
+	color: #808080;
+	font-size: 14px;
+	margin-bottom: 20px;
+	font-weight: normal;
+}
+
+.linksList {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.linksList li {
+	margin-bottom: 12px;
+	position: relative;
+	width: fit-content;
+}
+
+.linksList a {
+	color: #ffffff;
+	text-decoration: none;
+	font-size: 16px;
+	transition: opacity 0.2s;
+	width: fit-content;
+}
+
+.linksList a:after {
+	content: '';
+	position: absolute;
+	bottom: -2px;
+	left: 0;
+	width: 0%;
+	height: 1px;
+	background-color: #fff;
+	transition: 0.5s;
+}
+
+.linksList li:hover a:after {
+	width: 100%;
+}
+
+.appStoreSection {
+	display: flex;
+	gap: 20px;
+	margin-bottom: 40px;
+}
+
+.appStoreLink img {
+	height: 40px;
+	width: auto;
+}
+
+.bottomSection {
+	border-top: 1px solid #333;
+	padding-top: 20px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.bottomNav {
+	display: flex;
+	gap: 20px;
+	flex-wrap: wrap;
+}
+
+.bottomNav li {
+	list-style: none;
+	position: relative;
+}
+
+.bottomNav a {
+	color: #ffffff;
+	text-decoration: none;
+	font-size: 14px;
+	transition: opacity 0.2s;
+	width: fit-content;
+}
+
+.bottomNav a:after {
+	content: '';
+	position: absolute;
+	bottom: -2px;
+	left: 0;
+	width: 0%;
+	height: 1px;
+	background-color: #fff;
+	transition: 0.5s;
+}
+
+.bottomNav li:hover a:after {
+	width: 100%;
+}
+
+.copyright {
+	color: #808080;
+	font-size: 14px;
+}
+
+@media (max-width: 768px) {
+	.linksSection {
+		grid-template-columns: 1fr;
+		gap: 30px;
+	}
+
+	.bottomSection {
+		flex-direction: column;
+		gap: 20px;
+		text-align: center;
+	}
+
+	.bottomNav {
+		justify-content: center;
+	}
+}
+.custom-radio {
+	appearance: none;
+	width: 20px;
+	height: 20px;
+	border: 2px solid #2062a9;
+	border-radius: 4px;
+	display: inline-block;
+	position: relative;
+	cursor: pointer;
+}
+
+.custom-radio:checked {
+	background-color: #ff4000;
+}
+
+.custom-radio:checked::before {
+	content: '';
+	width: 10px;
+	height: 10px;
+	background-color: white;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	border-radius: 2px;
+}
+.buttonContainer {
+	display: flex;
+	justify-content: center; /* توسيط الزر */
+	width: 100%; /* يجعل الحاوية تأخذ عرض العنصر بالكامل */
+	margin-top: 10px; /* مسافة من الأعلى */
+}
+
+.buttonContainer {
+	display: flex;
+	justify-content: center;
+	align-items: center; /* تأكد من أن العناصر لا تتمدد */
+	width: 100%;
+	margin-top: 10px;
+}
+
+.buttonContainer button {
+	background-color: #ff6600;
+	color: white;
+	font-weight: bold;
+	font-size: 14px;
+	padding: 10px 10px; /* تصغير حجم الزر */
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	text-align: center;
+	transition: background-color 0.3s ease-in-out;
+
+	/* منع التمدد */
+	width: auto;
+	height: auto;
+	max-width: 150px; /* الحد الأقصى للعرض إذا لزم الأمر */
+	max-height: 40px; /* الحد الأقصى للارتفاع لمنع التمدد */
+	flex-grow: 0; /* منع التمدد داخل flexbox */
+}
+
+.buttonContainer button:hover {
+	background-color: #e65c00;
+}
+
+/***/
+.container {
+	width: 100%;
+}
+
+.carsGrid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr); /* ✅ كل 3 سيارات في صف واحد */
+	gap: 20px; /* مسافة بين العناصر */
+	width: 100%;
+}
+
+.detailsContainer {
+	grid-column: 1 / -1; /* ✅ يجعل التفاصيل تمتد بعرض الصفحة بالكامل */
+	width: 100%;
+	margin-top: 20px;
+}

@@ -1,0 +1,89 @@
+.saleBox {
+  background-image: url("https://img.sixt.com/2800/a1d32aef-c392-481a-b9f4-90ec46d8cee3.jpg"); 
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  height: 400px;
+  position: relative;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.discount {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid white;
+}
+
+.discount h2 {
+  font-size: 36px;
+  margin: 0;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 900;
+  margin: 0.5rem 0;
+  margin-top: 1rem;
+}
+
+p {
+  font-size: 14px;
+  margin-bottom: 1.5rem;
+}
+
+.findOutMore { /* حق البوتن */
+  background-color: transparent;
+  color: white;
+  border: 1px solid rgb(218, 208, 208);
+  padding: 8px 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.findOutMore:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .saleBox {
+    padding: 1rem;
+  }
+
+  .discount {
+    font-size: 20px;
+  }
+
+  .discount h2 {
+    font-size: 28px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .findOutMore {
+    font-size: 14px;
+  }
+}

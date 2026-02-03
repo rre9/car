@@ -1,0 +1,116 @@
+.container {
+	border: 2px solid transparent; /* بدون حواف في الوضع العادي */
+	position: relative;
+	box-shadow: 0.3s ease-in-out;
+	/* overflow: hidden; */
+	transition: border 0.3s ease-in-out;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	padding: 5px;
+}
+
+.icons {
+	display: flex;
+	margin-top: 14px;
+}
+.icons .icon {
+	width: auto;
+	display: flex;
+	justify-content: space-between;
+	background-color: #a9a5a574;
+	border-radius: 15px;
+	align-items: center;
+	/* color: #e0e0e0;
+   */
+	color: #fff;
+	margin: 0 3px;
+	padding: 1px 7px;
+}
+.icons .icon .span {
+	font-weight: 400;
+	font-size: 14px;
+	margin-left: 5px;
+	color: #fff;
+	/* color: rgb(241, 236, 236); */
+}
+
+.carImage {
+	height: 60vh;
+}
+
+.carImage img {
+	width: 100%;
+	height: 100%;
+	border-radius: 12px;
+}
+
+.carInfo {
+	padding: 1rem;
+	position: absolute;
+	top: 0;
+	width: 100%;
+	/* opacity:50%; */
+}
+
+.carInfo h3 {
+	/* margin: 0 0 0rem 0; */
+	font-weight: bold;
+	color: #fff;
+	font-weight: bold;
+	font-size: 1.2em; /* يصغر الخط بناءً على الحجم الافتراضي */
+}
+.carInfo p {
+	margin: 0.25rem 0;
+	font-weight: bolder;
+	margin-bottom: 2px;
+	color: #fff;
+}
+
+.cardbootom {
+	height: 100px;
+	display: flex;
+	flex-direction: column;
+	gap: 0px;
+	color: #fff;
+	position: absolute;
+	bottom: 0;
+	padding: 0 10px;
+	width: 100%;
+}
+.cardbootom .price {
+	font-size: 0.9rem;
+}
+
+/*(  768px) */
+@media (max-width: 768px) {
+	.carImage {
+		height: 40vh;
+	}
+
+	.carInfo h3 {
+		font-size: 1em;
+	}
+
+	.icons .icon {
+		font-size: 12px;
+		padding: 2px 7px;
+	}
+}
+
+/* 1024 px */
+@media (max-width: 1024px) {
+	.carImage {
+		height: 45vh;
+	}
+
+	.carInfo h3 {
+		font-size: 1.1em;
+	}
+
+	.icons .icon {
+		font-size: 13px;
+		padding: 3px 8px;
+	}
+}

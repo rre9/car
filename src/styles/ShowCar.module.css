@@ -1,0 +1,47 @@
+.navbar1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: black;
+  color:aliceblue;
+}
+
+.register1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.language1 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.inputContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* توسيط حقل الإدخال */
+  align-items: center;
+  position: relative;
+}
+
+.inputField {
+  width: 60%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.editIcon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+}
+.do11{
+  margin-left: 100px;
+}
+
+

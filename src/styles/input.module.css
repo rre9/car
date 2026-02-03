@@ -1,0 +1,19 @@
+.box {
+	display: flex;
+	flex-direction: column;
+}
+label {
+	font-weight: bold;
+}
+.box label span {
+	color: lightgrey;
+}
+
+input {
+	border-radius: 12px;
+	border: 1px solid lightgrey;
+	padding: 15px;
+	outline: none;
+	caret-color: orangered;
+	font-size: 600;
+}

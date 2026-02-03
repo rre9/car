@@ -1,0 +1,348 @@
+.container {
+	margin-top: 20px;
+	margin-bottom: 20px;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-top: 35px;
+	padding-bottom: 35px;
+	background-color: #eaeaef;
+	transition: opacity 0.3s ease;
+	margin: auto;
+}
+
+.selectedCar {
+	display: flex;
+	flex: 1;
+	position: relative;
+	width: 90%;
+	height: 100%;
+	border-radius: 15px;
+	box-shadow: 4px 1px 5px rgba(0, 0, 0, 0.03);
+}
+.carGrops {
+	width: 90%;
+	margin: auto;
+	display: flex;
+	gap: 20px;
+}
+/* image */
+
+.selectCarImg {
+	width: 50%;
+	border-top-left-radius: 10px;
+	border-bottom-left-radius: 10px;
+}
+.pTitile {
+	color: #fff;
+}
+.title {
+	font-size: 24px;
+	font-weight: 600;
+}
+
+.detailsInfo {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 40%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	padding: 20px;
+	height: 100%;
+	color: #fff;
+}
+
+.detailsDown {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.detailsDownIcons {
+	display: flex;
+	gap: 15px;
+	align-items: center;
+}
+
+/* Form Details  */
+.form {
+	background-color: #fff;
+	width: 700px;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	padding: 30px 30px 50px 30px;
+	color: #000;
+	display: flex;
+	flex-direction: column;
+	position: relative;
+}
+.formDetails {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 20px;
+}
+
+.formBottom {
+	margin-top: 1rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	color: #000;
+}
+.finalPrice {
+	font-size: 14px;
+	color: gray;
+}
+
+.formBottomPrice {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+}
+.formBottomPriceTop {
+	display: flex;
+	flex-direction: column;
+	position: relative;
+}
+
+.formBottomPriceTopRight {
+	/* display: flex; */
+	/* align-items: center; */
+	font-weight: bold;
+}
+
+.priceDetail {
+	position: relative;
+	cursor: pointer;
+	width: fit-content;
+}
+.priceDetail a {
+	color: #000;
+	text-decoration: none;
+	transition: opacity 0.2s;
+	width: fit-content;
+}
+
+.priceDetail a::after {
+	content: '';
+	position: absolute;
+	bottom: -2px;
+	left: 0;
+	width: 100%;
+	height: 1.5px;
+	background-color: #000;
+	transition: 0.5s;
+}
+.priceDetail:hover :after {
+	width: 0%;
+}
+/* button */
+.btn {
+	cursor: pointer;
+	width: 50%;
+}
+.nextBtn {
+	background-color: inherit;
+	outline: none;
+	border: none;
+	color: #fff;
+	width: 100%;
+	padding: 15px 5px;
+	border-radius: 10px;
+	background-color: #ff5000;
+	margin-top: 25px;
+}
+.nextBtn:hover {
+	background-color: #e65c00;
+}
+
+/* form detail lables*/
+.formItems {
+	display: flex;
+	flex-direction: column;
+}
+.icon {
+	position: absolute;
+	/* top: 18px; */
+	right: 15px;
+}
+.Item {
+	font-weight: 500;
+	font-size: 16;
+	margin-bottom: 10px;
+}
+.lableCol {
+	display: flex;
+	flex-direction: column;
+	padding: 5px 15px;
+	border-radius: 0px 0px 5px 5px;
+	width: 100%;
+	cursor: pointer;
+}
+.lRow {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.options {
+	font-weight: 500;
+	font-size: 16;
+	margin-bottom: 10px;
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 15px;
+}
+.formLablelOne {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	padding: 5px 15px;
+	border-radius: 5px 5px 0px 0px;
+	width: 100%;
+	cursor: pointer;
+}
+
+.formInputs {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 15px;
+	/* background-color: red; */
+	width: 100%;
+}
+.formInput {
+	transform: scale(1.8);
+	accent-color: #000;
+	width: 7%;
+}
+
+.formSpanText {
+	font-size: 14px;
+	font-weight: bold;
+}
+.formSpanText2 {
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.formPText {
+	margin: 5px 0;
+	font-size: 14px;
+	color: gray;
+	white-space: nowrap;
+}
+
+@media ((max-width: 768px)) {
+	.carGrops {
+		width: 100%;
+	}
+	.container {
+		width: 100%;
+		padding: 0px;
+	}
+	.selectedCar {
+		flex-direction: column;
+		width: 100%;
+	}
+	.selectCarImg {
+		width: 100%;
+		height: 50%;
+		border-top-left-radius: 0px;
+		border-bottom-left-radius: 0px;
+		/* flex: 1; */
+	}
+	.title {
+		color: #000;
+	}
+	.showWalked {
+		position: absolute;
+		top: 230px;
+		color: #fff;
+	}
+	.detailsInfo {
+		position: static;
+		width: 100%;
+		height: auto;
+		color: #000;
+		gap: 12px;
+	}
+	.detailsDown {
+		align-items: start;
+		gap: 7px;
+	}
+	.form {
+		width: 100%;
+		padding: 10px;
+	}
+	.formBottom {
+		flex-wrap: wrap;
+		width: 100%;
+		display: block;
+	}
+	.btn {
+		width: 100%;
+		margin-top: 15px;
+	}
+	.formBottomPriceTop {
+		/* flex-direction: row; */
+		flex: 1;
+	}
+	.formBottomPrice {
+		flex-direction: row-reverse;
+		justify-content: space-between;
+	}
+
+	.formInput {
+		align-self: start;
+		margin-top: 8px;
+		transform: scale(1.5);
+	}
+	.lRow {
+		display: block;
+	}
+	.formSpanText2 {
+		margin-left: 27px;
+	}
+	.formLablelOne {
+		flex-direction: row;
+	}
+	.formInputs {
+		justify-content: start;
+	}
+
+	.icon {
+		top: 2px;
+		right: 15px;
+	}
+
+	.finalPrice {
+		font-size: 20px;
+		color: #000;
+		font-weight: 600;
+	}
+}
+/* cancel btn */
+.cancelBtnDev {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.cancelBtn {
+	text-align: end;
+	border: none;
+	background-color: inherit;
+}
+
+@media (max-width: 768px) {
+	.container {
+		flex-direction: row;
+	}
+	.container > * {
+		width: 100%; /* العنصر يأخذ العرض بالكامل */
+	}
+}

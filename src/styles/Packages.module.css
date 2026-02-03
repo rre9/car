@@ -1,0 +1,221 @@
+.subNav {
+	margin: 1rem auto;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 10px 0px;
+	border-bottom: 1px solid lightgray;
+}
+
+.subNavDiv {
+	width: 90%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.subNavDivIcon {
+	cursor: pointer;
+	color: #000;
+}
+.subNavDiv h2 {
+	font-weight: 800;
+}
+
+.subNavDiv2 {
+	/* width: 28%; */
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.subNavDiv2 div {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.total {
+	font-size: 16px;
+	font-weight: bold;
+}
+.totalValue {
+	font-size: 26px;
+	font-weight: 600;
+}
+.priceDetail {
+	align-self: end;
+	font-weight: bold;
+	font-size: 10px;
+}
+
+.priceDetail {
+	font-size: 12px;
+}
+
+.subNavBtn {
+	border: none;
+	background-color: orange;
+	border-radius: 12px;
+	padding: 15px 5px;
+	color: #fff;
+	width: 190px;
+	font-weight: 600;
+	font-size: 18px;
+}
+/* constrain */
+.constrain {
+	width: 90%;
+	margin: auto;
+	border-radius: 7px;
+	padding: 15px;
+	margin-top: 15;
+	display: flex;
+	align-items: start;
+	gap: 7px;
+	background-color: #f4f4f9;
+}
+
+/************ booking overview *********/
+.book {
+	width: 65%;
+	margin-left: 75px;
+}
+.container {
+	width: 100%;
+	margin: auto;
+	margin-bottom: 20px;
+	border-radius: 10px;
+}
+.bookingOverview {
+	flex: 1 1 300px;
+	height: fit-content;
+	padding: 15px;
+	gap: 7px;
+	display: flex;
+	flex-direction: column;
+	background-color: #f4f4f9;
+	border-radius: 10px;
+}
+
+.bookingOverviewTitle {
+	font-size: 16px;
+	font-weight: bold;
+}
+.bookingOverviewOptions {
+	display: flex;
+	justify-content: space-between;
+}
+.right {
+	display: flex;
+	gap: 10px;
+	align-items: start;
+}
+.fontSize {
+	font-size: 14px;
+}
+/*********** package group ************/
+.packageGroup {
+	width: 90%;
+	display: flex;
+	gap: 25px;
+	align-items: center;
+	justify-content: center;
+	margin: auto;
+}
+
+/************** package ************/
+.package {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	width: 90%;
+	gap: 15px;
+	margin: 20px auto;
+}
+
+@media (max-width: 768px) {
+	.subNavDiv {
+		flex-direction: column;
+	}
+	.subNavDiv2 {
+		position: absolute;
+		bottom: 232px;
+		width: 100%;
+		justify-content: space-between;
+		padding: 5px;
+		border-top: 2px solid #f4f4f9;
+	}
+	.packageGroup {
+		display: block;
+	}
+	.bookingOverview {
+		width: 100%;
+		margin-bottom: 100px;
+	}
+	.package {
+		width: 100%;
+	}
+	.book {
+		width: 90%;
+		margin: auto;
+	}
+}
+.package label {
+	flex: 1 1 300px;
+	border-radius: 15px;
+	cursor: pointer;
+}
+.packageTop {
+	display: flex;
+	flex-direction: column;
+	background-color: #f4f4f9;
+	border-top-right-radius: 15px;
+	border-top-left-radius: 15px;
+	padding: 15px;
+	gap: 7px;
+}
+.title {
+	font-size: 22px;
+	font-weight: bold;
+}
+.packageTopLeft {
+	display: flex;
+	justify-content: space-between;
+}
+.rating {
+	display: flex;
+	gap: 2px;
+}
+.packageTopBottom {
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.packges {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	padding-top: 10px;
+}
+
+.discount {
+	font-size: 20px;
+	font-weight: 600;
+	padding: 5px 15px;
+}
+.onePackge {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 1px 10px;
+}
+
+.onePackge div {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.onePackge span {
+	font-size: 14px;
+}

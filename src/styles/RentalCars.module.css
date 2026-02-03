@@ -1,0 +1,197 @@
+.rentalSection {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 75%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.contentWrapper {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  justify-content: space-between;
+}
+
+.leftColumn {
+  flex: 0 0 40%;
+  padding-top: 40px;
+}
+
+.rightColumn {
+  flex: 0 0 55%;
+}
+
+.heading {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  letter-spacing: -0.02em;
+  color: #000000;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333333;
+  max-width: 400px;
+}
+
+.tabsNav {
+  margin-bottom: 32px;
+}
+
+.tabsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+}
+
+.tabButton {
+  background: none;
+  border: none;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #666666;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.3s;
+}
+
+.tabButton.active {
+  color: #ffffff;
+  background-color: #000000;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.locationsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.column li {
+  list-style: none;
+  position: relative;
+  width: fit-content;
+}
+
+.locationLink {
+  color: #000000;
+  text-decoration: none;
+  font-size: 14px;
+  transition: opacity 0.2s;
+  width: fit-content;
+}
+
+.locationLink:after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background-color: #000;
+  transition: 0.5s;
+}
+
+.column li:hover .locationLink:after {
+  width: 100%;
+}
+
+.seeAllWrapper {
+  margin-top: 24px;
+  position: relative;
+  width: fit-content;
+}
+
+.seeAllLink {
+  color: #000000;
+  font-size: 14px;
+  transition: opacity 0.2s;
+  text-decoration: none;
+}
+
+.seeAllLink:after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  right: 0;
+  width: 100%;
+  height: 1px;
+  background-color: #000;
+  transition: 1s;
+}
+
+.seeAllLink::before {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background-color: #000;
+  transition: 2s;
+}
+
+
+.seeAllWrapper:hover .seeAllLink:after {
+  width: 0%;
+}
+.seeAllWrapper:hover .seeAllLink::before {
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .contentWrapper {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .leftColumn,
+  .rightColumn {
+    flex: 1;
+  }
+
+  .description {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 36px;
+  }
+
+  .locationsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tabsList {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .locationsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heading {
+    font-size: 32px;
+  }
+}

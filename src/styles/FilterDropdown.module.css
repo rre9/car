@@ -1,0 +1,42 @@
+.filterContainer {
+	display: flex;
+	gap: 10px; /* المسافة بين القائمتين */
+}
+
+.dropdown {
+	position: relative;
+	background-color: red;
+}
+
+.dropdownButton {
+	background-color: black;
+	color: white;
+	padding: 8px 12px;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+}
+
+.dropdownContent {
+	display: none;
+	position: absolute;
+	background: white;
+	border-radius: 8px;
+	box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+	width: 100%;
+	z-index: 10;
+}
+
+.dropdown:hover .dropdownContent {
+	display: block;
+}
+
+.option {
+	padding: 10px;
+	text-align: center;
+	cursor: pointer;
+}
+
+.option:hover {
+	background-color: #f0f0f0;
+}
